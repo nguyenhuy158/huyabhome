@@ -32,6 +32,7 @@ const STUB_NAMES = [
   "shellcheck",
   "shfmt",
   "sqlite3",
+  "ssh",
 ];
 const SYSTEM_PATH = "/usr/bin:/bin";
 

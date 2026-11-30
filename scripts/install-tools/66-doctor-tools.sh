@@ -1,5 +1,5 @@
 DOCTOR_PREREQS="git curl python3 node npm"
-DOCTOR_TOOLS="bws gh mise cf wrangler biome cloudflared browse gitleaks jq rg fd shellcheck shfmt sqlite3"
+DOCTOR_TOOLS="bws gh mise cf wrangler biome cloudflared browse gitleaks jq rg fd shellcheck shfmt sqlite3 ssh"
 
 doctor_isolated() {
   HOME="$DOCTOR_HOME" XDG_CACHE_HOME="$DOCTOR_HOME/cache" XDG_CONFIG_HOME="$DOCTOR_HOME/config" \

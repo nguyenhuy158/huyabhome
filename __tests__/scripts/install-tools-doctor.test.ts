@@ -35,6 +35,7 @@ const CHECKED_TOOLS = [
   "shellcheck",
   "shfmt",
   "sqlite3",
+  "ssh",
 ];
 const PERSONAL_STEPS = [
   "verify",
