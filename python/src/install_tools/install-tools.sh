@@ -42,7 +42,7 @@ NODE_MIN_MINOR=18
 GIT_USER_NAME="${GIT_USER_NAME:-huy}"
 GIT_USER_EMAIL="${GIT_USER_EMAIL:-huy.ntq02@gmail.com}"
 GIT_HOOKS_DIR="${GIT_HOOKS_DIR:-$HOME/.config/git/hooks}"
-DEV_UTILS="${DEV_UTILS:-jq:jq rg:ripgrep fd:fd-find shellcheck:shellcheck shfmt:shfmt sqlite3:sqlite3}"
+DEV_UTILS="${DEV_UTILS:-jq:jq rg:ripgrep fd:fd-find shellcheck:shellcheck shfmt:shfmt sqlite3:sqlite3 ssh:openssh-client}"
 
 detect_platform() {
   case "$(uname -s)-$(uname -m)" in
@@ -644,7 +644,7 @@ doctor_summary() {
 }
 
 DOCTOR_PREREQS="git curl python3 node npm"
-DOCTOR_TOOLS="bws gh mise cf wrangler biome cloudflared browse gitleaks jq rg fd shellcheck shfmt sqlite3"
+DOCTOR_TOOLS="bws gh mise cf wrangler biome cloudflared browse gitleaks jq rg fd shellcheck shfmt sqlite3 ssh"
 
 doctor_isolated() {
   HOME="$DOCTOR_HOME" XDG_CACHE_HOME="$DOCTOR_HOME/cache" XDG_CONFIG_HOME="$DOCTOR_HOME/config" \
@@ -902,7 +902,7 @@ readme_tools_table() {
 | cloudflared | $(tool_version cloudflared) | tunnels; login or token needed to run one |
 | browse (Browserbase CLI) | $(tool_version browse) | uses \`BB_API_KEY\` from bws |
 | gitleaks | $(tool_version gitleaks) | secret scanner; pre-commit hook in \`$GIT_HOOKS_DIR\` |
-| jq, rg, fd, shellcheck, shfmt | $(tool_version jq) / $(tool_version rg) | dev utils; installed only when missing |
+| jq, rg, fd, shellcheck, shfmt, ssh | $(tool_version jq) / $(tool_version rg) | dev utils; installed only when missing |
 | tailscale | $(tool_version tailscale) | $(tailscale_state) |
 | pipimcp, pipicli (pipiops) | $(pipiops_version) | PR workspace token source: $(pipiops_token_source) |
 

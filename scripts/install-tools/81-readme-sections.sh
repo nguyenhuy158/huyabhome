@@ -23,7 +23,7 @@ readme_tools_table() {
 | cloudflared | $(tool_version cloudflared) | tunnels; login or token needed to run one |
 | browse (Browserbase CLI) | $(tool_version browse) | uses \`BB_API_KEY\` from bws |
 | gitleaks | $(tool_version gitleaks) | secret scanner; pre-commit hook in \`$GIT_HOOKS_DIR\` |
-| jq, rg, fd, shellcheck, shfmt | $(tool_version jq) / $(tool_version rg) | dev utils; installed only when missing |
+| jq, rg, fd, shellcheck, shfmt, ssh | $(tool_version jq) / $(tool_version rg) | dev utils; installed only when missing |
 | tailscale | $(tool_version tailscale) | $(tailscale_state) |
 | pipimcp, pipicli (pipiops) | $(pipiops_version) | PR workspace token source: $(pipiops_token_source) |
 
