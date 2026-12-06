@@ -14,9 +14,8 @@ jobs:
   # build/ with `wrangler dev --local` (remote bindings off, so writes stay in
   # .wrangler/state) and runs both smoke suites. No Cloudflare credentials.
   check:
-    uses: nguyenhuy158/kit/.github/workflows/check.yml@v0.1.0
+    uses: nguyenhuy158/kit/.github/workflows/check.yml@v0.6.4
     with:
-      run-build: true
       run-e2e: true
 
   # Workers Builds only runs `pnpm run build`, so this is the only place the
