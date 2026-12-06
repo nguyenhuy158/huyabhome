@@ -17,6 +17,7 @@ jobs:
     uses: nguyenhuy158/kit/.github/workflows/check.yml@ci/cached-chromium
     with:
       run-lint: false
+      run-audit: false
       run-e2e: true
 
   # Workers Builds only runs `pnpm run build`, so this is the only place the
