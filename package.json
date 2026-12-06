@@ -26,7 +26,7 @@
 		"e2e:prod": "E2E_BASE_URL=https://huyab.cfd node e2e/readonly-smoke.mjs"
 	},
 	"dependencies": {
-		"@huyab/analytics": "github:nguyenhuy158/kit#v0.6.3&path:packages/analytics",
+		"@huyab/analytics": "github:nguyenhuy158/kit#v0.6.6&path:packages/analytics",
 		"@tailwindcss/typography": "^0.5.19",
 		"@tiptap/extension-link": "^3.14.0",
 		"@tiptap/extension-underline": "^3.14.0",
