@@ -7,7 +7,8 @@ import {
   Scripts,
   ScrollRestoration,
 } from "react-router";
-import { Suspense } from "react";
+import { initAnalytics } from "@huyab/analytics";
+import { Suspense, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Compass, Home } from "lucide-react";
 
@@ -103,6 +104,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 import { NuqsAdapter } from 'nuqs/adapters/react-router/v7';
 
 export default function App() {
+  useEffect(() => {
+    void initAnalytics();
+  }, []);
+
   return (
     <NuqsAdapter>
       <Outlet />
